@@ -1,6 +1,6 @@
 # App Store Review - Agent Skill for AI Coding Assistants
 
-An agent skill that helps developers prepare, submit, and repair iOS App Store submissions, whether the app is built with Xcode, Expo/EAS, Xcode Cloud, CI, or another supported pipeline. Built by [rege-ontop89](https://github.com/rege-ontop89) from the process of shipping Kobo Profit Tracker through its first App Store approval.
+An agent skill that helps developers prepare, submit, and repair iOS App Store submissions, whether the app is built with Xcode, Expo/EAS, Xcode Cloud, CI, or another supported pipeline. Built by [Aregheviogaga Akporaro](https://r3ge.xyz/) ([rege-ontop89](https://github.com/rege-ontop89)) from the process of shipping Kobo Profit Tracker through its first App Store approval.
 
 AI coding assistants are good at building features, but App Store review spans much more than code: signing, builds, App Store Connect metadata, privacy labels, permission prompts, subscriptions, reviewer access, physical-device evidence, and rejection responses. This skill helps an agent inspect the whole submission instead of guessing from one screen or treating every rejection as a reason to rebuild.
 
